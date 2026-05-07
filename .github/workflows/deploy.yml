@@ -1,9 +1,9 @@
+# just a deploy
 name: Deploy static site to EC2
 
 on:
   push:
     branches: [ "main", "workflow_dispatch" ]
-
 jobs:
   deploy:
     runs-on: ubuntu-latest
